@@ -26,7 +26,7 @@
   - Engineered an end-to-end analytics pipeline over 180,519 order lines (65,752 orders) with a 4-fact, 6-dimension SQL Server star schema, SQL reconciliation suite, and row-level security.
   - Built a 4-page Power BI report with semi-additive DAX inventory measures, uncovering a 57% late-shipment rate, 85% revenue concentration across 8 SKUs, and an October 2017 source-data structural shift.
 
-- **Integrated Production & Distribution Optimization** — *Python, CPLEX, HiGHS*
+- **[Integrated Production & Distribution Optimization](https://github.com/Amantiw-rayq/Multi_Echelon_Supply_Chain_Optimization)** — *Python, CPLEX, HiGHS*
   - Formulated a 7-stage LP, MILP, stochastic programming, and 95% CVaR optimization pipeline on Walmart M5 data to hedge demand uncertainty and plant outages at a 95% fill rate.
   - Reduced operating costs by **46%–58%** via daily rolling-horizon control across 30 stochastic scenarios (VSS up to 16,508 CU), backed by 18,927 lines of Python and 4,567 zero-failure regression tests.
 
